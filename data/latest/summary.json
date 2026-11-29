@@ -1,13 +1,13 @@
 {
  "date": "2026-11-29",
- "total_rows": 137476,
+ "total_rows": 137566,
  "chains": {
   "dedeman_ro": {
-   "products": 102465,
+   "products": 130571,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 18003.4
+   "expired": 177,
+   "seconds": 15217.9
   }
  }
 }
