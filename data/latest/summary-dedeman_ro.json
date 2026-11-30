@@ -2,11 +2,11 @@
  "date": "2026-11-30",
  "chains": {
   "dedeman_ro": {
-   "products": 94811,
+   "products": 130203,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 18005.0
+   "expired": 439,
+   "seconds": 16992.2
   }
  }
 }
