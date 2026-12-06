@@ -1,12 +1,12 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "chains": {
   "dedeman_ro": {
-   "products": 70200,
+   "products": 102741,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18003.8
+   "seconds": 18005.1
   }
  }
 }
