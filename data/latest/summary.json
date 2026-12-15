@@ -3,7 +3,7 @@
  "total_rows": 135952,
  "chains": {
   "dedeman_ro": {
-   "error": "collapse guard: 36692 rows vs 135952 before",
+   "error": "collapse guard: 0 rows vs 135952 before",
    "kept_previous": true
   }
  }
