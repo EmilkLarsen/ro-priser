@@ -3,11 +3,8 @@
  "total_rows": 135952,
  "chains": {
   "dedeman_ro": {
-   "products": 36692,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 18004.5
+   "error": "collapse guard: 36692 rows vs 135952 before",
+   "kept_previous": true
   }
  }
 }
