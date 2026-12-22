@@ -2,11 +2,8 @@
  "date": "2026-12-22",
  "chains": {
   "dedeman_ro": {
-   "products": 38025,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 18004.5
+   "error": "collapse guard: 38025 rows vs 136536 before",
+   "kept_previous": true
   }
  }
 }
